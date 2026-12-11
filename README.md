@@ -98,6 +98,9 @@ Script không tạo lại DB, không chỉnh firewall, không cài dịch vụ h
 `Jenkinsfile` gọi cùng script trên agent có nhãn `windows-dotnet`, .NET 8 và Python. File đã được soạn để tái sử dụng; trạng thái Jenkins thực phải được ghi theo môi trường có chạy Jenkins.
 Báo cáo Word và ảnh minh chứng được bàn giao cục bộ; không đưa các tệp đó lên repository công khai qua Git.
 
+Repository đích: https://github.com/BaoThien1805/BTTH04. Máy hiện cần đăng nhập lại GitHub cho HTTPS Git; không đưa token vào mã nguồn hoặc chat.
+Sau khi đăng nhập Git Credential Manager, chạy `./scripts/publish-github.ps1`. Script kiểm tra origin và mã đã commit, push nhánh main rồi theo dõi workflow của đúng SHA; kết quả ghi ở `docs/evidence/github-run.json`.
+
 ## Đo hiệu quả dùng Gen AI
 
 `scripts/measure-productivity.ps1` cung cấp đồng hồ ghi nhận hai chế độ Manual/Assisted. Mỗi cặp cần cùng tiêu chí chấp nhận, tác vụ có độ khó tương đương và tính cả kiểm tra/sửa lỗi.

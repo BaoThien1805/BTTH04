@@ -1,0 +1,4 @@
+{"level": "INFO", "operation": "risk", "completed": true, "summary": {"accuracy": 0.7222222222222222}}
+{"level": "INFO", "operation": "debt", "completed": true, "summary": {"reviewCount": 0}}
+{"level": "INFO", "operation": "rca", "completed": true, "summary": {}}
+{"level": "INFO", "operation": "check", "completed": true, "summary": {"total": 7, "failed": 0}}

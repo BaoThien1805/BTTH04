@@ -1,0 +1,14 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  QLHocSinh.DTO -> D:\HocKi1Nam4\TH_CNPM\QLHocSinh_BTTH04\src\QLHocSinh.DTO\bin\Release\net8.0\QLHocSinh.DTO.dll
+  QLHocSinh.BLL -> D:\HocKi1Nam4\TH_CNPM\QLHocSinh_BTTH04\src\QLHocSinh.BLL\bin\Release\net8.0\QLHocSinh.BLL.dll
+  QLHocSinh.DAL -> D:\HocKi1Nam4\TH_CNPM\QLHocSinh_BTTH04\src\QLHocSinh.DAL\bin\Release\net8.0\QLHocSinh.DAL.dll
+  QLHocSinh.Checks -> D:\HocKi1Nam4\TH_CNPM\QLHocSinh_BTTH04\src\QLHocSinh.Checks\bin\Release\net8.0\QLHocSinh.Checks.dll
+  QLHocSinh.GUI -> D:\HocKi1Nam4\TH_CNPM\QLHocSinh_BTTH04\src\QLHocSinh.GUI\bin\Release\net8.0-windows\QLHocSinh.GUI.dll
+  QLHocSinh.UiChecks -> D:\HocKi1Nam4\TH_CNPM\QLHocSinh_BTTH04\src\QLHocSinh.UiChecks\bin\Release\net8.0-windows\QLHocSinh.UiChecks.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.77

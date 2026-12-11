@@ -1,0 +1,32 @@
+PASS BLL accepts and trims valid input
+PASS BLL rejects empty ID
+PASS BLL rejects ID longer than 20
+PASS BLL rejects non-ASCII ID
+PASS BLL rejects empty name
+PASS BLL rejects name longer than 50
+PASS BLL rejects address longer than 150
+PASS BLL rejects negative score
+PASS BLL rejects score above 10
+PASS BLL rejects NaN score
+PASS BLL rejects infinite score
+PASS BLL rejects future birth date
+PASS BLL rejects date outside SQL datetime range
+PASS BLL rejects missing class
+PASS BLL accepts 20-character ID and boundary scores
+PASS BLL preserves original update ID
+PASS BLL forwards class filter
+PASS BOLop rejects empty class name
+PASS BLL rejects overlong lookup ID
+PASS SQL lists synthetic classes
+PASS SQL updates class
+PASS SQL find persists Unicode
+PASS SQL class filter
+PASS SQL duplicate INSERT rejected
+PASS SQL rename to duplicate rolls back atomically
+PASS SQL rename to 20 chars and edit score
+PASS SQL UPDATE missing row does not insert
+PASS SQL parameterized quote lookup
+PASS SQL class FK protects referenced class
+PASS SQL deleted row absent
+PASS SQL deleting missing row returns error
+RESULT 31/31 passed. D:\HocKi1Nam4\TH_CNPM\QLHocSinh_BTTH04\verification-results.json

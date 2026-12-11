@@ -1,0 +1,14 @@
+{"level":"INFO","name":"Strict locator works on baseline Form","passed":true,"error":null}
+{"level":"INFO","name":"Old exact selector is absent after UI change","passed":true,"error":null}
+{"level":"INFO","name":"Learnt locator repairs renamed student ID","passed":true,"error":null}
+{"level":"INFO","name":"Learnt locator repairs renamed full name","passed":true,"error":null}
+{"level":"INFO","name":"Learnt locator repairs renamed save button","passed":true,"error":null}
+{"level":"INFO","name":"Repaired save executes real Form INSERT event","passed":true,"error":null}
+{"level":"INFO","name":"Form UPDATE changes ID without inserting another row","passed":true,"error":null}
+{"level":"INFO","name":"Full 20-character ID remains visible in control","passed":true,"error":null}
+{"level":"INFO","name":"Search button executes real Form FIND event","passed":true,"error":null}
+{"level":"INFO","name":"Grid formats boolean gender as text without type error","passed":true,"error":null}
+{"level":"INFO","name":"Ambiguous semantic candidates are refused","passed":true,"error":null}
+{"level":"INFO","name":"Unknown or destructive semantic role is refused","passed":true,"error":null}
+{"level":"INFO","name":"No candidate does not fabricate a locator","passed":true,"error":null}
+{"level":"INFO","name":"Repair evidence contains observed replacement names","passed":true,"error":null}
