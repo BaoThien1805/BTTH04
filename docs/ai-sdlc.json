@@ -51,7 +51,19 @@
     "Run Jenkins on a provisioned agent if that environment is chosen"
   ],
   "productivityMeasurement": "Human paired-task protocol and timer implemented; no human observations yet; no 20-50% claim",
-  "externalDeployment": "Local pipeline 8/8 passed; GitHub execution pending initial source push",
+  "externalDeployment": {
+    "platform": "GitHub Actions",
+    "verifiedRun": "https://github.com/BaoThien1805/BTTH04/actions/runs/48707531545",
+    "conclusion": "success",
+    "remoteChecks": {
+      "business": 19,
+      "form": 14,
+      "aiTools": 7,
+      "pipelineStages": 8
+    },
+    "localSqlIntegrationChecks": 12,
+    "evidence": "Matching artifact downloaded and JSON results verified; remote runner does not connect to laptop SQL."
+  },
   "implementedAdvanced": [
     {
       "feature": "Self-healing Form tests",

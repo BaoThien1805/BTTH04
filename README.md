@@ -98,8 +98,9 @@ Script không tạo lại DB, không chỉnh firewall, không cài dịch vụ h
 `Jenkinsfile` gọi cùng script trên agent có nhãn `windows-dotnet`, .NET 8 và Python. File đã được soạn để tái sử dụng; trạng thái Jenkins thực phải được ghi theo môi trường có chạy Jenkins.
 Báo cáo Word và ảnh minh chứng được bàn giao cục bộ; không đưa các tệp đó lên repository công khai qua Git.
 
-Repository đích: https://github.com/BaoThien1805/BTTH04. Máy hiện cần đăng nhập lại GitHub cho HTTPS Git; không đưa token vào mã nguồn hoặc chat.
-Sau khi đăng nhập Git Credential Manager, chạy `./scripts/publish-github.ps1`. Script kiểm tra origin và mã đã commit, push nhánh main rồi theo dõi workflow của đúng SHA; kết quả ghi ở `docs/evidence/github-run.json`.
+Repository: https://github.com/BaoThien1805/BTTH04. [Lần chạy GitHub Actions đã xác minh thành công](https://github.com/BaoThien1805/BTTH04/actions/runs/48707531545).
+Artifact của run này xác nhận 19 ca BLL, 14 ca Form, 7 ca công cụ AI và 8 stage pipeline đều đạt. 12 ca SQL được kiểm chứng riêng trên laptop, không được suy ra từ runner GitHub.
+Chạy `./scripts/publish-github.ps1` sau khi commit các thay đổi đã rà soát. Script kiểm tra origin, push nhánh main và theo dõi workflow của đúng SHA; kết quả máy hiện tại ghi ở `docs/evidence/github-run.json` (tệp sinh tự động, không commit lại để tránh vòng lặp CI).
 
 ## Đo hiệu quả dùng Gen AI
 

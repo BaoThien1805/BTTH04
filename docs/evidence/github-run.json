@@ -1,8 +1,0 @@
-{
-  "status": "not_started",
-  "conclusion": null,
-  "repository": "https://github.com/BaoThien1805/BTTH04",
-  "localCommit": "195d8dee315af98fdedc41eb2e6638aec784c225",
-  "observedAt": "2026-12-11T03:36:05.857237+00:00",
-  "reason": "HTTPS push rejected: invalid username or token. SSH authentication also unavailable. No GitHub workflow has run."
-}

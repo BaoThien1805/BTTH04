@@ -7,3 +7,5 @@ artifacts/
 docs/images/
 **/productivity-observations.jsonl
 **/__pycache__/
+docs/evidence/github-run.json
+docs/evidence/github/
