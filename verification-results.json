@@ -1,0 +1,132 @@
+{
+  "executedAt": "2026-12-11T03:27:50.0418444+00:00",
+  "integration": true,
+  "total": 31,
+  "failed": 0,
+  "results": [
+    {
+      "name": "BLL accepts and trims valid input",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects empty ID",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects ID longer than 20",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects non-ASCII ID",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects empty name",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects name longer than 50",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects address longer than 150",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects negative score",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects score above 10",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects NaN score",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects infinite score",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects future birth date",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects date outside SQL datetime range",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects missing class",
+      "passed": true
+    },
+    {
+      "name": "BLL accepts 20-character ID and boundary scores",
+      "passed": true
+    },
+    {
+      "name": "BLL preserves original update ID",
+      "passed": true
+    },
+    {
+      "name": "BLL forwards class filter",
+      "passed": true
+    },
+    {
+      "name": "BOLop rejects empty class name",
+      "passed": true
+    },
+    {
+      "name": "BLL rejects overlong lookup ID",
+      "passed": true
+    },
+    {
+      "name": "SQL lists synthetic classes",
+      "passed": true
+    },
+    {
+      "name": "SQL updates class",
+      "passed": true
+    },
+    {
+      "name": "SQL find persists Unicode",
+      "passed": true
+    },
+    {
+      "name": "SQL class filter",
+      "passed": true
+    },
+    {
+      "name": "SQL duplicate INSERT rejected",
+      "passed": true
+    },
+    {
+      "name": "SQL rename to duplicate rolls back atomically",
+      "passed": true
+    },
+    {
+      "name": "SQL rename to 20 chars and edit score",
+      "passed": true
+    },
+    {
+      "name": "SQL UPDATE missing row does not insert",
+      "passed": true
+    },
+    {
+      "name": "SQL parameterized quote lookup",
+      "passed": true
+    },
+    {
+      "name": "SQL class FK protects referenced class",
+      "passed": true
+    },
+    {
+      "name": "SQL deleted row absent",
+      "passed": true
+    },
+    {
+      "name": "SQL deleting missing row returns error",
+      "passed": true
+    }
+  ]
+}

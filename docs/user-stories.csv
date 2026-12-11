@@ -1,0 +1,7 @@
+﻿ID,Mục tiêu,Điều kiện,Acceptance criteria
+US01,Tiếp nhận hồ sơ,Nhập đủ trường hợp lệ và lưu,Có đúng một hồ sơ mới trên lưới và SQL
+US02,Xem và chọn dòng,Chọn một dòng trong danh sách,Form nạp đúng dữ liệu và giữ mã gốc
+US03,Lọc theo lớp,Chọn một lớp hoặc Tất cả,Chỉ hiện học sinh thuộc lớp đã chọn
+US04,Tìm và cập nhật,"Tìm mã cũ, đổi thông tin hoặc mã","UPDATE đúng dòng, số học sinh không tăng"
+US05,Xóa hồ sơ,Chọn hồ sơ và đồng ý xác nhận,"Hồ sơ bị xóa, mã không có trả lỗi"
+US06,Dữ liệu không hợp lệ,"Nhập điểm, mã, ngày hoặc lớp sai",BLL trả lỗi trước khi ghi SQL

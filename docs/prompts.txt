@@ -1,0 +1,48 @@
+Phân tích
+Prompt tái lập
+Từ TKPM_BTTH04.pdf, trích yêu cầu tiếp nhận học sinh, lọc theo lớp, chọn dòng, kiểm tra hợp lệ. Viết user story và acceptance criteria có thể kiểm chứng.
+Đầu ra
+docs/user-stories.csv
+
+Thiết kế
+Prompt tái lập
+Thiết kế GUI, BLL, DAL và DTO cho WinForms. BLL độc lập UI/SQL, DAO triển khai interface. Vẽ lớp phân tích, lớp thiết kế và phối hợp Load, Save, Update, Delete, Filter.
+Đầu ra
+docs/diagrams/*.mmd
+
+Schema
+Prompt tái lập
+Tái sử dụng QLHOCSINH_BTTH02, MaHS varchar(20). Viết script chạy lại an toàn với PK, FK, CHECK và index MaLop. Chỉ thêm dữ liệu giả lập chưa có mã.
+Đầu ra
+database/QLHOCSINH.sql
+
+Refactoring
+Prompt tái lập
+Đưa validation từ MainForm sang BOHocSinh, tách DAOLop khỏi DAOHocSinh, giữ mã gốc khi sửa mã mới và xử lý UPDATE không tìm thấy.
+Đầu ra
+src/QLHocSinh.BLL và src/QLHocSinh.DAL
+
+Kiểm thử
+Prompt tái lập
+Sinh ca biên số điểm, NaN, Infinity, độ dài mã, lớp mất, Unicode và UPDATE mã trùng. Fixture SQL phải tự dọn và không sửa hồ sơ đã có.
+Đầu ra
+src/QLHocSinh.Checks/Program.cs
+
+CI
+Prompt tái lập
+Soạn pipeline Windows build, kiểm tra ranh giới layer, chạy checks BLL và publish WinForms. SQL tích hợp chỉ chạy riêng khi có cấu hình.
+Đầu ra
+.github/workflows/ci.yml
+
+RCA
+Prompt tái lập
+Phân tích nguyên nhân UPDATE thành INSERT và lỗi DataGridView kiểu bool. Đề xuất bản sửa cùng kiểm tra hồi quy chứng minh số dòng không tăng.
+Đầu ra
+docs/evidence/verification-results.json
+
+
+Bổ sung AI nâng cao
+Prompt tái lập
+Thiết kế self-healing locator có mô hình học từ văn bản UI tổng hợp, từ chối khi mơ hồ; dùng Form thật và DAO bộ nhớ. Xây mô hình rủi ro có holdout, baseline và nguồn dữ liệu rõ ràng. Sinh pipeline có checksum, triển khai bất biến và rollback; giữ log kiểm chứng thật. Không biến số liệu mô phỏng thành số liệu vận hành hoặc năng suất con người.
+Đầu ra
+src/QLHocSinh.UiChecks, tools/ai_quality.py, scripts/advanced-pipeline.ps1, scripts/deploy-local.ps1, infrastructure/local-plan.json.

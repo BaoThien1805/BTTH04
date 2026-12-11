@@ -1,0 +1,8 @@
+sequenceDiagram
+    User->>MainForm: Select class filter
+    MainForm->>BOHocSinh: GetAllAsync(maLop)
+    BOHocSinh->>DAOHocSinh: GetAllAsync(maLop)
+    DAOHocSinh->>SQL: SELECT WHERE MaLop=@MaLop
+    SQL-->>MainForm: DTO list
+    User->>MainForm: Select row
+    MainForm->>MainForm: PopulateForm(dto)

@@ -1,0 +1,82 @@
+{
+  "assistant": "Codex",
+  "method": "Gen AI hỗ trợ phát triển theo yêu cầu trong phiên làm việc",
+  "items": [
+    {
+      "stage": "Phân tích",
+      "reproductionPrompt": "Từ TKPM_BTTH04.pdf, trích yêu cầu tiếp nhận học sinh, lọc theo lớp, chọn dòng, kiểm tra hợp lệ. Viết user story và acceptance criteria có thể kiểm chứng.",
+      "output": "docs/user-stories.csv"
+    },
+    {
+      "stage": "Thiết kế",
+      "reproductionPrompt": "Thiết kế GUI, BLL, DAL và DTO cho WinForms. BLL độc lập UI/SQL, DAO triển khai interface. Vẽ lớp phân tích, lớp thiết kế và phối hợp Load, Save, Update, Delete, Filter.",
+      "output": "docs/diagrams/*.mmd"
+    },
+    {
+      "stage": "Schema",
+      "reproductionPrompt": "Tái sử dụng QLHOCSINH_BTTH02, MaHS varchar(20). Viết script chạy lại an toàn với PK, FK, CHECK và index MaLop. Chỉ thêm dữ liệu giả lập chưa có mã.",
+      "output": "database/QLHOCSINH.sql"
+    },
+    {
+      "stage": "Refactoring",
+      "reproductionPrompt": "Đưa validation từ MainForm sang BOHocSinh, tách DAOLop khỏi DAOHocSinh, giữ mã gốc khi sửa mã mới và xử lý UPDATE không tìm thấy.",
+      "output": "src/QLHocSinh.BLL và src/QLHocSinh.DAL"
+    },
+    {
+      "stage": "Kiểm thử",
+      "reproductionPrompt": "Sinh ca biên số điểm, NaN, Infinity, độ dài mã, lớp mất, Unicode và UPDATE mã trùng. Fixture SQL phải tự dọn và không sửa hồ sơ đã có.",
+      "output": "src/QLHocSinh.Checks/Program.cs"
+    },
+    {
+      "stage": "CI",
+      "reproductionPrompt": "Soạn pipeline Windows build, kiểm tra ranh giới layer, chạy checks BLL và publish WinForms. SQL tích hợp chỉ chạy riêng khi có cấu hình.",
+      "output": ".github/workflows/ci.yml"
+    },
+    {
+      "stage": "RCA",
+      "reproductionPrompt": "Phân tích nguyên nhân UPDATE thành INSERT và lỗi DataGridView kiểu bool. Đề xuất bản sửa cùng kiểm tra hồi quy chứng minh số dòng không tăng.",
+      "output": "docs/evidence/verification-results.json"
+    }
+  ],
+  "verification": {
+    "checks": 31,
+    "failed": 0,
+    "uiImages": 7,
+    "uiIntegrationChecks": 14,
+    "aiToolChecks": 7,
+    "localPipelineStages": 8
+  },
+  "plannedOnly": [
+    "Train and validate release-risk model on real CI history",
+    "Run Jenkins on a provisioned agent if that environment is chosen"
+  ],
+  "productivityMeasurement": "Human paired-task protocol and timer implemented; no human observations yet; no 20-50% claim",
+  "externalDeployment": "Local pipeline 8/8 passed; GitHub execution pending initial source push",
+  "implementedAdvanced": [
+    {
+      "feature": "Self-healing Form tests",
+      "implementation": "Supervised Naive Bayes locator; in-process Form integration; isolated memory fixtures",
+      "evidence": "docs/evidence/advanced/ui-self-healing.json"
+    },
+    {
+      "feature": "Release-risk prediction",
+      "implementation": "Logistic regression trained on 270 synthetic CI rows; 90 holdout rows",
+      "evidence": "docs/evidence/advanced/risk-evaluation.json"
+    },
+    {
+      "feature": "IaC and rollback",
+      "implementation": "Declarative local plan, immutable package and atomic pointer, checksum checks",
+      "evidence": "docs/evidence/advanced/deployment-checks.json"
+    },
+    {
+      "feature": "Proactive debt scan",
+      "implementation": "Heuristic file-level scan; MainForm split into partial files with public contract preserved",
+      "evidence": "docs/evidence/advanced/technical-debt.json"
+    },
+    {
+      "feature": "Root cause analysis",
+      "implementation": "Codex-assisted reviewed incidents, evidence mapping; not a live LLM service",
+      "evidence": "docs/evidence/advanced/rca.json"
+    }
+  ]
+}

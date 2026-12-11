@@ -1,0 +1,34 @@
+{
+  "total": 7,
+  "failed": 0,
+  "results": [
+    {
+      "name": "negative feature",
+      "passed": true
+    },
+    {
+      "name": "non-finite feature",
+      "passed": true
+    },
+    {
+      "name": "invalid rate",
+      "passed": true
+    },
+    {
+      "name": "non-binary indicator",
+      "passed": true
+    },
+    {
+      "name": "stable sigmoid at extreme inputs",
+      "passed": true
+    },
+    {
+      "name": "high-risk fixture scores above low-risk fixture",
+      "passed": true
+    },
+    {
+      "name": "seeded training is reproducible",
+      "passed": true
+    }
+  ]
+}

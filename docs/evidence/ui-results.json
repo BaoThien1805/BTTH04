@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "observations": [
+    {
+      "case": "Load",
+      "result": "6 students displayed",
+      "image": "ui-load.png"
+    },
+    {
+      "case": "Class filter",
+      "result": "CNTT2 shows only HS003",
+      "image": "ui-filter.png"
+    },
+    {
+      "case": "Select row",
+      "result": "HS003 fields and update button populated",
+      "image": "ui-select.png"
+    },
+    {
+      "case": "Invalid score",
+      "result": "11 rejected; row stays 7.75",
+      "image": "ui-validation.png"
+    },
+    {
+      "case": "Insert",
+      "result": "TH4DEMO611D inserted, 7 rows displayed",
+      "image": "ui-insert.png"
+    },
+    {
+      "case": "Update",
+      "result": "renamed to 20 chars, score 9, 7 rows displayed",
+      "image": "ui-update.png"
+    },
+    {
+      "case": "Find",
+      "result": "new ID found, score 9",
+      "image": "ui-find.png"
+    },
+    {
+      "case": "Cleanup",
+      "result": "created synthetic row removed via SQL, baseline 6 rows"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\QLHocSinh.GUI\QLHocSinh.GUI.csproj" />
+    <None Include="..\..\data\selector-training.json" Link="selector-training.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

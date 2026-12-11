@@ -1,0 +1,153 @@
+{
+  "executedAt": "2026-12-11T03:27:51.7464875+00:00",
+  "runner": "in-process WinForms integration",
+  "dataSource": "isolated in-memory synthetic repository; no SQL writes",
+  "model": "supervised multinomial Naive Bayes trained on synthetic labelled UI text",
+  "total": 14,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Strict locator works on baseline Form",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Old exact selector is absent after UI change",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Learnt locator repairs renamed student ID",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Learnt locator repairs renamed full name",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Learnt locator repairs renamed save button",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Repaired save executes real Form INSERT event",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Form UPDATE changes ID without inserting another row",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Full 20-character ID remains visible in control",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Search button executes real Form FIND event",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Grid formats boolean gender as text without type error",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Ambiguous semantic candidates are refused",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Unknown or destructive semantic role is refused",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "No candidate does not fabricate a locator",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Repair evidence contains observed replacement names",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "repairs": [
+    {
+      "role": "studentId",
+      "oldName": "inputStudentId",
+      "newName": "StudentCodeV2",
+      "observedLabel": "M\u00E3 s\u1ED1 h\u1ECDc sinh",
+      "score": 0.7638,
+      "runner": "in-process WinForms integration",
+      "model": "multinomial-naive-bayes",
+      "at": "2026-12-11T03:27:51.4373682+00:00"
+    },
+    {
+      "role": "fullName",
+      "oldName": "inputFullName",
+      "newName": "FullNameV2",
+      "observedLabel": "H\u1ECD v\u00E0 t\u00EAn",
+      "score": 0.8215,
+      "runner": "in-process WinForms integration",
+      "model": "multinomial-naive-bayes",
+      "at": "2026-12-11T03:27:51.4375835+00:00"
+    },
+    {
+      "role": "save",
+      "oldName": "actionSave",
+      "newName": "SaveRecordV2",
+      "observedLabel": "L\u01B0u h\u1ED3 s\u01A1",
+      "score": 0.7044,
+      "runner": "in-process WinForms integration",
+      "model": "multinomial-naive-bayes",
+      "at": "2026-12-11T03:27:51.4378609+00:00"
+    },
+    {
+      "role": "studentId",
+      "oldName": "inputStudentId",
+      "newName": "StudentCodeV2",
+      "observedLabel": "M\u00E3 s\u1ED1 h\u1ECDc sinh",
+      "score": 0.7638,
+      "runner": "in-process WinForms integration",
+      "model": "multinomial-naive-bayes",
+      "at": "2026-12-11T03:27:51.4379374+00:00"
+    },
+    {
+      "role": "fullName",
+      "oldName": "inputFullName",
+      "newName": "FullNameV2",
+      "observedLabel": "H\u1ECD v\u00E0 t\u00EAn",
+      "score": 0.8215,
+      "runner": "in-process WinForms integration",
+      "model": "multinomial-naive-bayes",
+      "at": "2026-12-11T03:27:51.438615+00:00"
+    },
+    {
+      "role": "save",
+      "oldName": "actionSave",
+      "newName": "SaveRecordV2",
+      "observedLabel": "L\u01B0u h\u1ED3 s\u01A1",
+      "score": 0.7044,
+      "runner": "in-process WinForms integration",
+      "model": "multinomial-naive-bayes",
+      "at": "2026-12-11T03:27:51.4403471+00:00"
+    },
+    {
+      "role": "save",
+      "oldName": "actionSave",
+      "newName": "SaveRecordV2",
+      "observedLabel": "L\u01B0u h\u1ED3 s\u01A1",
+      "score": 0.7044,
+      "runner": "in-process WinForms integration",
+      "model": "multinomial-naive-bayes",
+      "at": "2026-12-11T03:27:51.5332538+00:00"
+    }
+  ],
+  "limitation": "Not a cross-process mouse/keyboard or browser end-to-end runner. Scores are uncalibrated."
+}

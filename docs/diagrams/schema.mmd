@@ -1,0 +1,15 @@
+erDiagram
+ LOP ||--o{ HOCSINH : contains
+ LOP {
+ varchar MaLop PK
+ nvarchar TenLop
+ }
+ HOCSINH {
+ varchar MaHS PK
+ nvarchar HoTen
+ bit GioiTinh
+ datetime NgaySinh
+ nvarchar DiaChi
+ float DiemTB
+ varchar MaLop FK
+ }

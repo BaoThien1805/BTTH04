@@ -1,0 +1,27 @@
+{
+  "algorithm": "logistic regression, L2 regularization",
+  "features": [
+    "files_changed",
+    "lines_changed",
+    "schema_changed",
+    "ui_changed",
+    "prior_failure_rate"
+  ],
+  "scales": [
+    40.0,
+    1800.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "weights": [
+    -2.0481603289291446,
+    0.49714488438510984,
+    0.8409843317232205,
+    1.7288184153825048,
+    0.4964673915671421,
+    0.5228303995660444
+  ],
+  "trainedOn": "synthetic history only",
+  "split": "chronological 270 training / 90 holdout; no holdout fitting"
+}

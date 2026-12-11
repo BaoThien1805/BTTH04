@@ -1,0 +1,155 @@
+{
+  "method": "heuristic lexical file scan, not compiler AST or exact cyclomatic complexity",
+  "files": [
+    {
+      "file": "src/QLHocSinh.BLL/BOHocSinh.cs",
+      "lines": 47,
+      "branchTokensEstimate": 6,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.BLL/BOLop.cs",
+      "lines": 16,
+      "branchTokensEstimate": 0,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.BLL/BusinessException.cs",
+      "lines": 8,
+      "branchTokensEstimate": 0,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.BLL/IHocSinhDao.cs",
+      "lines": 11,
+      "branchTokensEstimate": 0,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.BLL/ILopDao.cs",
+      "lines": 11,
+      "branchTokensEstimate": 0,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.BLL/Rules.cs",
+      "lines": 20,
+      "branchTokensEstimate": 4,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.Checks/Program.cs",
+      "lines": 208,
+      "branchTokensEstimate": 11,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.DAL/DAOHocSinh.cs",
+      "lines": 97,
+      "branchTokensEstimate": 9,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.DAL/DAOLop.cs",
+      "lines": 57,
+      "branchTokensEstimate": 5,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.DAL/SqlConnectionFactory.cs",
+      "lines": 13,
+      "branchTokensEstimate": 0,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.DAL/SqlErrors.cs",
+      "lines": 13,
+      "branchTokensEstimate": 0,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.DTO/HocSinhInfo.cs",
+      "lines": 13,
+      "branchTokensEstimate": 0,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.DTO/LopInfo.cs",
+      "lines": 7,
+      "branchTokensEstimate": 0,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.GUI/AppLog.cs",
+      "lines": 27,
+      "branchTokensEstimate": 1,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.GUI/MainForm.cs",
+      "lines": 242,
+      "branchTokensEstimate": 20,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.GUI/MainForm.Layout.cs",
+      "lines": 162,
+      "branchTokensEstimate": 7,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.GUI/MainForm.Styles.cs",
+      "lines": 82,
+      "branchTokensEstimate": 6,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.GUI/Program.cs",
+      "lines": 54,
+      "branchTokensEstimate": 4,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.UiChecks/MemoryRepository.cs",
+      "lines": 38,
+      "branchTokensEstimate": 6,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.UiChecks/Program.cs",
+      "lines": 110,
+      "branchTokensEstimate": 7,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    },
+    {
+      "file": "src/QLHocSinh.UiChecks/SemanticLocator.cs",
+      "lines": 85,
+      "branchTokensEstimate": 15,
+      "reviewSuggested": false,
+      "emptyCatch": false
+    }
+  ],
+  "reviewCount": 0,
+  "emptyCatchCount": 0,
+  "blockingPolicy": "Empty catch blocks are forbidden. Large files are review warnings."
+}

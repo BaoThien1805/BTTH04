@@ -1,0 +1,13 @@
+{
+  "status": "protocol ready; no human observations collected",
+  "measure": "human elapsed time including verification and rework",
+  "modes": ["Manual", "Assisted"],
+  "tasks": [
+    {"id": "TASK-A", "goal": "Add an equivalent student lookup rule and its boundary checks", "acceptance": "valid result, invalid input rejected, regression suite passes"},
+    {"id": "TASK-B", "goal": "Add an equivalent class lookup rule and its boundary checks", "acceptance": "valid result, invalid input rejected, regression suite passes"}
+  ],
+  "design": "Use comparable task pairs and counterbalance task order across participants; report participant count, variation and learning effects.",
+  "formula": "(manual_seconds - assisted_seconds) / manual_seconds * 100",
+  "exclude": "Pairs where either task fails acceptance, missing timing, or zero manual time.",
+  "claim": "No claim of 20-50 percent human productivity gain without accepted paired observations."
+}

@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\QLHocSinh.DTO\QLHocSinh.DTO.csproj" />
+  </ItemGroup>
+</Project>

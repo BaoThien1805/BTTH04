@@ -1,0 +1,8 @@
+sequenceDiagram
+    User->>MainForm: Click Delete
+    MainForm->>User: Confirm
+    User->>MainForm: Yes
+    MainForm->>BOHocSinh: DeleteAsync(originalId)
+    BOHocSinh->>DAOHocSinh: DeleteAsync(originalId)
+    DAOHocSinh->>SQL: DELETE WHERE MaHS=@MaHS
+    SQL-->>MainForm: Refresh list

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "application": "QLHocSinh.BTTH04",
+  "deploymentRoot": "artifacts/deployment-lab",
+  "runtime": "Microsoft.WindowsDesktop.App 8.0",
+  "database": "existing SQL Server; connection from environment or appsettings.json",
+  "strategy": "immutable releases with atomic current pointer and explicit rollback",
+  "scope": "local practice environment; no DB recreation or machine-wide configuration"
+}

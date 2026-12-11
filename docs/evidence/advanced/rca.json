@@ -1,0 +1,50 @@
+{
+  "method": "Codex-assisted diagnosis captured as reviewed incident records; deterministic evidence matching",
+  "liveLlmService": false,
+  "incidents": [
+    {
+      "id": "RCA01",
+      "observed": "UPDATE of a missing original ID",
+      "expected": "explicit failure without INSERT",
+      "signals": [
+        "SQL UPDATE missing row does not insert",
+        "BLL preserves original update ID"
+      ],
+      "diagnosis": "Keep originalId separately and never fallback to INSERT inside Update.",
+      "fix": "BOHocSinh.UpdateAsync and DAOHocSinh.UpdateAsync",
+      "kind": "regression",
+      "matchedChecks": {
+        "SQL UPDATE missing row does not insert": true,
+        "BLL preserves original update ID": true
+      }
+    },
+    {
+      "id": "RCA02",
+      "observed": "DataGridView formatted value has a wrong type",
+      "expected": "text Nam/Nữ from boolean DTO",
+      "signals": [
+        "SQL find persists Unicode"
+      ],
+      "diagnosis": "Bind a text column and format bool for display; preserve bool in DTO.",
+      "fix": "MainForm.ConfigureGrid / CellFormatting",
+      "kind": "code-review",
+      "matchedChecks": {
+        "SQL find persists Unicode": true
+      }
+    },
+    {
+      "id": "RCA03",
+      "observed": "MSB3021/MSB3026 locked GUI DLL during rebuild",
+      "expected": "build can replace output",
+      "signals": [
+        "MSB3021",
+        "QLHocSinh.GUI"
+      ],
+      "diagnosis": "A previous GUI process still owns output DLLs; close the old instance and rebuild.",
+      "fix": "Close old GUI, then rebuild; CI uses a clean workspace.",
+      "kind": "observed build failure",
+      "matchedChecks": {}
+    }
+  ],
+  "limitation": "This command reproduces evidence mapping; it does not impersonate a live generative log-analysis service."
+}

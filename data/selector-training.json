@@ -1,0 +1,11 @@
+{
+  "provenance": "Synthetic text examples authored with Codex; no real student data.",
+  "examples": {
+    "studentId": ["Mã học sinh", "Mã số học sinh", "Mã định danh học sinh", "Student identifier code", "Student ID", "Student code"],
+    "fullName": ["Họ tên", "Họ và tên", "Họ tên học sinh", "Full name", "Student full name", "Tên đầy đủ"],
+    "score": ["Điểm trung bình", "Điểm tổng kết", "Điểm học tập", "Average score", "Grade average", "Mean mark"],
+    "save": ["Lưu thông tin", "Lưu hồ sơ", "Ghi hồ sơ", "Cập nhật", "Save student", "Update record", "Lưu thay đổi"],
+    "search": ["Tìm theo mã", "Tìm học sinh", "Tra cứu hồ sơ", "Search student", "Find record", "Lookup student"],
+    "other": ["Địa chỉ", "Lớp", "Ngày sinh", "Đóng", "Thoát", "Xóa học sinh", "Xóa hồ sơ", "Delete record", "Quận huyện", "Refresh list", "Giới tính"]
+  }
+}

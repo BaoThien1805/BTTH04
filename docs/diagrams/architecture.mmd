@@ -1,0 +1,10 @@
+flowchart TD
+ GUI[GUI MainForm] --> BLL[BLL BOHocSinh / BOLop]
+ BLL --> Contracts[IHocSinhDao / ILopDao]
+ DAL[DAL DAOHocSinh / DAOLop] -. implements .-> Contracts
+ DAL --> SQL[(SQL Server QLHOCSINH_BTTH02)]
+ GUI -. uses .-> DTO[DTO HocSinhInfo / LopInfo]
+ BLL -. uses .-> DTO
+ DAL -. uses .-> DTO
+ Program[Program composition root] -. constructs .-> GUI
+ Program -. constructs .-> DAL

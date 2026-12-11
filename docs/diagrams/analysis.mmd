@@ -1,0 +1,27 @@
+classDiagram
+class ManHinhTiepNhan {
+  <<boundary>>
+  +nhapHoSo()
+  +hienThiDanhSach()
+}
+class TiepNhanHocSinh {
+  <<control>>
+  +kiemTraHopLe()
+  +luuHoSo()
+}
+class HocSinh {
+  <<entity>>
+  MaHS
+  HoTen
+  DiemTB
+  NgaySinh
+}
+class LopHoc {
+  <<entity>>
+  MaLop
+  TenLop
+}
+ManHinhTiepNhan --> TiepNhanHocSinh
+TiepNhanHocSinh --> HocSinh
+TiepNhanHocSinh --> LopHoc
+LopHoc "1" -- "0..*" HocSinh

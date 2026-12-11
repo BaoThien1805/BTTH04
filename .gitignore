@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+artifacts/
+*.docx
+docs/images/
+**/productivity-observations.jsonl
+**/__pycache__/

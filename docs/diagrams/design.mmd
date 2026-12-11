@@ -1,0 +1,28 @@
+classDiagram
+MainForm --> BOHocSinh
+MainForm --> BOLop
+BOHocSinh --> IHocSinhDao
+BOHocSinh --> ILopDao
+BOLop --> ILopDao
+IHocSinhDao <|.. DAOHocSinh
+ILopDao <|.. DAOLop
+DAOHocSinh --> SqlConnectionFactory
+DAOLop --> SqlConnectionFactory
+BOHocSinh ..> HocSinhInfo
+BOLop ..> LopInfo
+class IHocSinhDao {
+ <<interface>>
+ +GetAllAsync(maLop,ct)
+ +FindAsync(maHS,ct)
+ +InsertAsync(dto,ct)
+ +UpdateAsync(originalId,dto,ct)
+ +DeleteAsync(maHS,ct)
+}
+class ILopDao {
+ <<interface>>
+ +GetAllAsync(ct)
+ +ExistsAsync(maLop,ct)
+ +InsertAsync(dto,ct)
+ +UpdateAsync(dto,ct)
+ +DeleteAsync(maLop,ct)
+}

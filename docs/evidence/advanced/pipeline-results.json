@@ -1,0 +1,57 @@
+{
+  "runId": "20261211032747-46c5ff",
+  "executedAt": "2026-12-11T03:28:23.0669923+00:00",
+  "executor": "local PowerShell pipeline",
+  "integration": true,
+  "passed": true,
+  "stages": [
+    {
+      "name": "01-architecture",
+      "passed": true,
+      "seconds": 0.1064491,
+      "log": "01-architecture.log"
+    },
+    {
+      "name": "02-build",
+      "passed": true,
+      "seconds": 1.9949506,
+      "log": "02-build.log"
+    },
+    {
+      "name": "03-business-sql",
+      "passed": true,
+      "seconds": 0.8635121,
+      "log": "03-business-sql.log"
+    },
+    {
+      "name": "04-self-healing",
+      "passed": true,
+      "seconds": 1.7968818,
+      "log": "04-self-healing.log"
+    },
+    {
+      "name": "05-ai-quality",
+      "passed": true,
+      "seconds": 3.6627274,
+      "log": "05-ai-quality.log"
+    },
+    {
+      "name": "06-publish",
+      "passed": true,
+      "seconds": 9.195739,
+      "log": "06-publish.log"
+    },
+    {
+      "name": "07-deploy-rollback",
+      "passed": true,
+      "seconds": 18.1990496,
+      "log": "07-deploy-rollback.log"
+    },
+    {
+      "name": "08-package-safety",
+      "passed": true,
+      "seconds": 0.1044303,
+      "log": "08-package-safety.log"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "applyRelease": "20261211032747-46c5ff-a",
+  "upgradeRelease": "20261211032747-46c5ff-b",
+  "idempotent": true,
+  "rollbackTo": "20261211032747-46c5ff-a",
+  "healthMode": "--self-check",
+  "passed": true
+}

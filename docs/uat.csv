@@ -1,0 +1,9 @@
+﻿ID,Story,Bước thực hiện,Kết quả mong đợi,Kết quả thực tế
+UAT01,US01,"Nhập hồ sơ TH4DEMO611D, điểm 8, lưu","7 dòng, thông báo đã thêm",Đạt UI + SQL
+UAT02,US02,Chọn HS003 trong lưới CNTT2,"Nạp Lê Quốc Bảo, điểm 7,75",Đạt UI
+UAT03,US03,Chọn CNTT class 2,Lưới chỉ có HS003,Đạt UI + SQL
+UAT04,US04,"Đổi mã fixture thành 20 ký tự, điểm 9","7 dòng, mã mới và điểm 9",Đạt UI + SQL
+UAT05,US04,Tìm mã mới sau khi làm mới Form,"Hồ sơ nạp lại, điểm 9",Đạt UI + SQL
+UAT06,US05,Delete mã fixture trong kiểm tra SQL,"Find trả null, xóa lần 2 báo lỗi",Đạt SQL
+UAT07,US06,Nhập điểm 11 khi chọn HS003,"Form báo lỗi, SQL vẫn 7,75",Đạt UI + BLL
+UAT08,US06,Update mã trùng hoặc mã gốc mất,Không tạo thêm hồ sơ,Đạt SQL

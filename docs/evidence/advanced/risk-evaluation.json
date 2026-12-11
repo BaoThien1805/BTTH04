@@ -1,0 +1,45 @@
+{
+  "executedAt": "2026-12-11T03:27:55.554235+00:00",
+  "source": "synthetic",
+  "trainRows": 270,
+  "holdoutRows": 90,
+  "seed": 20261211,
+  "accuracy": 0.7222222222222222,
+  "majorityBaseline": 0.5666666666666667,
+  "precision": 0.6521739130434783,
+  "recall": 0.7692307692307693,
+  "confusionMatrix": {
+    "tp": 30,
+    "tn": 35,
+    "fp": 16,
+    "fn": 9
+  },
+  "examples": [
+    {
+      "scenario": "small change",
+      "features": {
+        "files_changed": 2,
+        "lines_changed": 35,
+        "schema_changed": 0,
+        "ui_changed": 0,
+        "prior_failure_rate": 0.02
+      },
+      "score": 0.1196,
+      "recommendation": "standard checks"
+    },
+    {
+      "scenario": "schema and UI change",
+      "features": {
+        "files_changed": 34,
+        "lines_changed": 1550,
+        "schema_changed": 1,
+        "ui_changed": 1,
+        "prior_failure_rate": 0.45
+      },
+      "score": 0.8262,
+      "recommendation": "full regression and schema review"
+    }
+  ],
+  "policy": "Advisory only. Synthetic model never bypasses mandatory checks or authorizes deployment.",
+  "limitations": "No real historical CI data; score is not calibrated for production; not human productivity."
+}

@@ -1,0 +1,8 @@
+sequenceDiagram
+    MainForm->>BOHocSinh: InsertAsync(dto) / UpdateAsync(originalId,dto)
+    BOHocSinh->>BOHocSinh: ValidateAsync(dto)
+    BOHocSinh->>DAOLop: ExistsAsync(maLop)
+    DAOLop->>SQL: SELECT class
+    BOHocSinh->>DAOHocSinh: Insert / Update
+    DAOHocSinh->>SQL: Parameterized INSERT / UPDATE
+    SQL-->>MainForm: Result / BusinessException

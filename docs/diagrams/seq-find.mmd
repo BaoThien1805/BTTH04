@@ -1,0 +1,7 @@
+sequenceDiagram
+    User->>MainForm: Find code
+    MainForm->>BOHocSinh: FindAsync(id)
+    BOHocSinh->>DAOHocSinh: FindAsync(id)
+    DAOHocSinh->>SQL: SELECT WHERE MaHS=@MaHS
+    SQL-->>MainForm: HocSinhInfo or null
+    MainForm->>MainForm: PopulateForm + save original ID

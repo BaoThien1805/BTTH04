@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\QLHocSinh.DTO\QLHocSinh.DTO.csproj" />
+    <ProjectReference Include="..\QLHocSinh.BLL\QLHocSinh.BLL.csproj" />
+    <ProjectReference Include="..\QLHocSinh.DAL\QLHocSinh.DAL.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+sequenceDiagram
+    MainForm->>BOLop: GetAllAsync()
+    BOLop->>DAOLop: GetAllAsync()
+    DAOLop->>SQL: SELECT LOP
+    SQL-->>MainForm: List LopInfo
+    MainForm->>BOHocSinh: GetAllAsync(null)
+    BOHocSinh->>DAOHocSinh: GetAllAsync(null)
+    DAOHocSinh->>SQL: SELECT HOCSINH JOIN LOP
+    SQL-->>MainForm: List HocSinhInfo
